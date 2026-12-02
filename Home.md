@@ -1,5 +1,3 @@
 # Org notes wiki
 
-![sample](sample.png)
-
-Created for the wiki-channel verification.
+Wiki channel verified on 2026-12-02; fixture removed.
